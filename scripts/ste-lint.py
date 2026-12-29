@@ -475,8 +475,8 @@ def selftest():
                      "marketing-adjective", "passive-voice", "present-perfect"):
         assert expected in rules, expected
     # Action nouns, a phrasal verb and a passive in one sentence.
-    findings, _ = lint("The implementation of the backup policy should be carried out "
-                       "prior to the initiation of the server upgrade.")
+    findings, _ = lint("The printer needs the installation of new drivers. "
+                       "To facilitate the calculation of ink costs, a test must be carried out.")
     rules = [f["rule"] for f in findings]
     assert rules.count("nominalization") == 2, findings
     for expected in ("phrasal-verb", "passive-voice", "plain-word"):

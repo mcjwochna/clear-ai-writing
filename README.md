@@ -71,7 +71,17 @@ The second command runs 8 fictional cases with the `claude` command and uses you
 
 ## Credits
 
-The linter and the first version of the rule tables come from [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) by Dustin Yuchen Teng (MIT). I extended the linter and added the explain mode, the auto mode, the conflict and ambiguity lines, the examples and the evals.
+This is a personal project by Maciej Wochna. It builds on [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) by Dustin Yuchen Teng (MIT).
+
+**From the original project:** the linter, the first version of the rule tables, and the strict and flavored modes.
+
+**What I added:**
+
+- The explain mode and the automatic choice of a mode.
+- The meaning check, with `Conflict:` and `Ambiguous:` lines for the author.
+- Output shapes for each type of text, for example an error message or a runbook.
+- Linter rules for plain words, more phrasal verbs and more action nouns.
+- The fictional examples, and the evals that run the skill with a real model.
 
 ## License
 
