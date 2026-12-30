@@ -20,6 +20,10 @@ It also finds problems that a style checker cannot see:
 
 > Conflict: "Always answer in the user's language" vs "Reply in English only". The author must choose.
 
+![An instruction for an AI agent on the left. On the right, the rewritten text, one conflict and one unclear word](docs/in-action.jpeg)
+
+*Illustration, fictional example.*
+
 ## Install
 
 You need Claude Code and Python 3.
